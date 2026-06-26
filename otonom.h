@@ -9,5 +9,6 @@ public:
 private:
     int tahrikPwm, dumenPwm1, dumenPwm2, dumenyon1, dumenyon2;
     int hedef;
+    int _last_pwm;
 };
 #endif

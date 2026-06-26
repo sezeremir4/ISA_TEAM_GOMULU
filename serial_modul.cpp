@@ -12,7 +12,7 @@ void SerialModul::begin(int baudRate) {
 
 void SerialModul::dataAl() {
     // NOT: ROS 2 verisi Serial1'den geliyorsa aşağıdaki 'Serial' yazılarını 'Serial1' yapın.
-    if (Serial.available() >= 0) {
+    if (Serial.available() > 0) {
         String gelenVeri = Serial.readStringUntil('\n'); 
         gelenVeri.trim(); 
 
