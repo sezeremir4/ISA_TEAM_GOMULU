@@ -49,10 +49,10 @@ void OtonomModul::otonom(int pc_aci, int derece, int hiz) {
 
     // Yön: hedef > 0 → sağa kır, hedef < 0 → sola kır
     analogWrite(tahrikPwm, hiz);
-    if (hedef > 0 && derece < 40) {
+    if (hedef > 0 && derece < 55) {
         digitalWrite(dumenyon1, HIGH); digitalWrite(dumenyon2, LOW);
         analogWrite(dumenPwm1, ham_pwm); analogWrite(dumenPwm2, ham_pwm);
-    } else if (hedef < 0 && derece > -40) {
+    } else if (hedef < 0 && derece > -55) {
         digitalWrite(dumenyon1, LOW); digitalWrite(dumenyon2, HIGH);
         analogWrite(dumenPwm1, ham_pwm); analogWrite(dumenPwm2, ham_pwm);
     } else {
