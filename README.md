@@ -1,1 +1,1 @@
-# ISA_TEAM_Gomulu_2026
+# ISA_TEAM_GOMULU
